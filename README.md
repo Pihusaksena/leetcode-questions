@@ -248,9 +248,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Backtracking
 |  |
 | ------- |
+| [0052-n-queens-ii](https://github.com/Pihusaksena/leetcode-questions/tree/master/0052-n-queens-ii) |
 | [0401-binary-watch](https://github.com/Pihusaksena/leetcode-questions/tree/master/0401-binary-watch) |
 ## Quicksort
 |  |
 | ------- |
 | [0455-assign-cookies](https://github.com/Pihusaksena/leetcode-questions/tree/master/0455-assign-cookies) |
+## Algorithm X
+|  |
+| ------- |
+| [0052-n-queens-ii](https://github.com/Pihusaksena/leetcode-questions/tree/master/0052-n-queens-ii) |
 <!---LeetCode Topics End-->
