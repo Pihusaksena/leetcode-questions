@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1189-maximum-number-of-balloons](https://github.com/Pihusaksena/leetcode-questions/tree/master/1189-maximum-number-of-balloons) |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/Pihusaksena/leetcode-questions/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
 | [1249-minimum-remove-to-make-valid-parentheses](https://github.com/Pihusaksena/leetcode-questions/tree/master/1249-minimum-remove-to-make-valid-parentheses) |
+| [1678-goal-parser-interpretation](https://github.com/Pihusaksena/leetcode-questions/tree/master/1678-goal-parser-interpretation) |
 ## Stack
 |  |
 | ------- |
