@@ -156,6 +156,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0226-invert-binary-tree](https://github.com/Pihusaksena/leetcode-questions/tree/master/0226-invert-binary-tree) |
 | [0404-sum-of-left-leaves](https://github.com/Pihusaksena/leetcode-questions/tree/master/0404-sum-of-left-leaves) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/Pihusaksena/leetcode-questions/tree/master/0701-insert-into-a-binary-search-tree) |
+| [0783-minimum-distance-between-bst-nodes](https://github.com/Pihusaksena/leetcode-questions/tree/master/0783-minimum-distance-between-bst-nodes) |
 | [0894-all-possible-full-binary-trees](https://github.com/Pihusaksena/leetcode-questions/tree/master/0894-all-possible-full-binary-trees) |
 ## Breadth-First Search
 |  |
@@ -165,6 +166,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0226-invert-binary-tree](https://github.com/Pihusaksena/leetcode-questions/tree/master/0226-invert-binary-tree) |
 | [0404-sum-of-left-leaves](https://github.com/Pihusaksena/leetcode-questions/tree/master/0404-sum-of-left-leaves) |
 | [0463-island-perimeter](https://github.com/Pihusaksena/leetcode-questions/tree/master/0463-island-perimeter) |
+| [0783-minimum-distance-between-bst-nodes](https://github.com/Pihusaksena/leetcode-questions/tree/master/0783-minimum-distance-between-bst-nodes) |
 ## Binary Tree
 |  |
 | ------- |
@@ -174,6 +176,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0226-invert-binary-tree](https://github.com/Pihusaksena/leetcode-questions/tree/master/0226-invert-binary-tree) |
 | [0404-sum-of-left-leaves](https://github.com/Pihusaksena/leetcode-questions/tree/master/0404-sum-of-left-leaves) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/Pihusaksena/leetcode-questions/tree/master/0701-insert-into-a-binary-search-tree) |
+| [0783-minimum-distance-between-bst-nodes](https://github.com/Pihusaksena/leetcode-questions/tree/master/0783-minimum-distance-between-bst-nodes) |
 | [0894-all-possible-full-binary-trees](https://github.com/Pihusaksena/leetcode-questions/tree/master/0894-all-possible-full-binary-trees) |
 ## Monotonic Stack
 |  |
@@ -256,6 +259,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0701-insert-into-a-binary-search-tree](https://github.com/Pihusaksena/leetcode-questions/tree/master/0701-insert-into-a-binary-search-tree) |
 | [0704-binary-search](https://github.com/Pihusaksena/leetcode-questions/tree/master/0704-binary-search) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/Pihusaksena/leetcode-questions/tree/master/0744-find-smallest-letter-greater-than-target) |
+| [0783-minimum-distance-between-bst-nodes](https://github.com/Pihusaksena/leetcode-questions/tree/master/0783-minimum-distance-between-bst-nodes) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -263,6 +267,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0226-invert-binary-tree](https://github.com/Pihusaksena/leetcode-questions/tree/master/0226-invert-binary-tree) |
 | [0404-sum-of-left-leaves](https://github.com/Pihusaksena/leetcode-questions/tree/master/0404-sum-of-left-leaves) |
 | [0463-island-perimeter](https://github.com/Pihusaksena/leetcode-questions/tree/master/0463-island-perimeter) |
+| [0783-minimum-distance-between-bst-nodes](https://github.com/Pihusaksena/leetcode-questions/tree/master/0783-minimum-distance-between-bst-nodes) |
 ## Interactive
 |  |
 | ------- |
