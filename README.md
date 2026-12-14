@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/Pihusaksena/leetcode-questions/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
 | [1249-minimum-remove-to-make-valid-parentheses](https://github.com/Pihusaksena/leetcode-questions/tree/master/1249-minimum-remove-to-make-valid-parentheses) |
 | [1678-goal-parser-interpretation](https://github.com/Pihusaksena/leetcode-questions/tree/master/1678-goal-parser-interpretation) |
+| [2900-longest-unequal-adjacent-groups-subsequence-i](https://github.com/Pihusaksena/leetcode-questions/tree/master/2900-longest-unequal-adjacent-groups-subsequence-i) |
 ## Stack
 |  |
 | ------- |
@@ -40,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0045-jump-game-ii](https://github.com/Pihusaksena/leetcode-questions/tree/master/0045-jump-game-ii) |
 | [0455-assign-cookies](https://github.com/Pihusaksena/leetcode-questions/tree/master/0455-assign-cookies) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Pihusaksena/leetcode-questions/tree/master/0921-minimum-add-to-make-parentheses-valid) |
+| [2900-longest-unequal-adjacent-groups-subsequence-i](https://github.com/Pihusaksena/leetcode-questions/tree/master/2900-longest-unequal-adjacent-groups-subsequence-i) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -73,6 +75,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0907-sum-of-subarray-minimums](https://github.com/Pihusaksena/leetcode-questions/tree/master/0907-sum-of-subarray-minimums) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Pihusaksena/leetcode-questions/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [2094-finding-3-digit-even-numbers](https://github.com/Pihusaksena/leetcode-questions/tree/master/2094-finding-3-digit-even-numbers) |
+| [2900-longest-unequal-adjacent-groups-subsequence-i](https://github.com/Pihusaksena/leetcode-questions/tree/master/2900-longest-unequal-adjacent-groups-subsequence-i) |
 | [3483-unique-3-digit-even-numbers](https://github.com/Pihusaksena/leetcode-questions/tree/master/3483-unique-3-digit-even-numbers) |
 ## Hash Table
 |  |
@@ -204,6 +207,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0907-sum-of-subarray-minimums](https://github.com/Pihusaksena/leetcode-questions/tree/master/0907-sum-of-subarray-minimums) |
 | [1025-divisor-game](https://github.com/Pihusaksena/leetcode-questions/tree/master/1025-divisor-game) |
 | [1137-n-th-tribonacci-number](https://github.com/Pihusaksena/leetcode-questions/tree/master/1137-n-th-tribonacci-number) |
+| [2900-longest-unequal-adjacent-groups-subsequence-i](https://github.com/Pihusaksena/leetcode-questions/tree/master/2900-longest-unequal-adjacent-groups-subsequence-i) |
 ## Enumeration
 |  |
 | ------- |
